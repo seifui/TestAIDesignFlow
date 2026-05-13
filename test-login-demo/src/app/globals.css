@@ -1,0 +1,13 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "tailwindcss";
+@source "../../node_modules/@thisuni/ui/dist";
+@import "@thisuni/ui/styles";
+
+html,
+body {
+  font-family: var(--font-family), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
