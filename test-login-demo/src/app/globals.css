@@ -3,8 +3,8 @@
 @import "@fontsource/inter/600.css";
 @import "@fontsource/inter/700.css";
 @import "tailwindcss";
-@source "../../node_modules/@thisuni/ui/dist";
-@import "@thisuni/ui/styles";
+@source "../../node_modules/pathum-ds-library/dist";
+@import "pathum-ds-library/styles";
 
 html,
 body {

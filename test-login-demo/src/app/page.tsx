@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Button, Input } from "@thisuni/ui";
+import { Button, Input } from "pathum-ds-library";
 
 export default function LoginPage() {
   return (
